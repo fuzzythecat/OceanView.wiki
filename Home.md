@@ -1,4 +1,4 @@
-## 어서오세요 OceanView 위키입니다!
+## Welcome to the OceanView wiki!
 
 #### OceanView [[개발하는 법|OceanView 개발하는 법]]
 #### EV3에 [[코드를 연동하는 법|소스 코드를 EV3 블록에 적용하는 법]]
